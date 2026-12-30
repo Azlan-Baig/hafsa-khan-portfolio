@@ -12,9 +12,9 @@ export default function Header() {
     { label: 'Work', href: '/case-studies' },
     { label: 'Logos', href: '/logo-marks' },
     { label: 'About', href: '/about-me' },
-    { label: 'Tools & Courses', href: '/design-tools' },
+    // { label: 'Tools & Courses', href: '/design-tools' },
     { label: 'Contact', href: '/work-with-me' },
-    { label: 'Shop', href: 'https://www.fellowdesignersclub.com/', external: true },
+    // { label: 'Shop', href: 'https://www.fellowdesignersclub.com/', external: true },
   ];
 
   // Close mobile menu on route change
